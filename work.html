@@ -10,10 +10,9 @@
     />
     <link
       rel="icon"
-      type="image/svg+xml"
-      href="assets/branding-images/charis-catotocan-logo-favicon-c.svg"
+      type="image/svg"
+      href="assets/branding-images/charis-catotocan-favicon.svg"
     />
-    <!-- TODO: replace with your real domain. Open Graph images need an absolute URL. -->
     <meta
       property="og:image"
       content="https://your-domain.com/screenshot.jpg"
@@ -22,76 +21,72 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css"
     />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
-      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
     <link rel="stylesheet" href="./styles/style.css" />
   </head>
 
   <body class="work-page" id="top">
-    <section class="hero">
-      <header class="hero-header">
-        <ul class="nav-branding">
-          <!-- Logo (standalone LI) -->
-          <li class="nav-branding-logo">
-            <a href="work.html">
-              <img
-                src="assets/branding-images/charis-catotocan-logo-colour.svg"
-                alt="Charis Catotocan logo"
-              />
-            </a>
-          </li>
-          <li class="nav-branding-item">
-            <ul class="nav-branding-group">
-              <li class="nav-branding-item">
-                <a href="work.html" class="nav-link-primary" aria-current="page"
-                  >WORK</a
-                >
-              </li>
-              <li class="nav-branding-item">
-                <!-- Label says PROGRESS but file is play.html. Rename the file if you want them to match. -->
-                <a href="play.html" class="nav-link-primary">PROGRESS</a>
-              </li>
-              <li class="nav-branding-item">
-                <a href="about.html" class="nav-link-primary">ABOUT</a>
-              </li>
-            </ul>
-          </li>
-        </ul>
-      </header>
-      <div class="hero-headline-wrapper">
-        <h3
-          class="hero-headline hero-pop"
-          aria-level="1"
-          aria-label="Charis Catotocan"
-          data-rotate="₍ᐢ•ﻌ•ᐢ₎✧˖°.|CHARIS CATOTOCAN"
-        >
-          <span class="rotator-inner" aria-hidden="true">₍ᐢ•ﻌ•ᐢ₎✧˖°.</span>
-        </h3>
-        <p class="work-page hero-pop">
-          Charis Catotocan .⋆✿° Creating brands you can chew on
-        </p>
-      </div>
-    </section>
+    <header class="hero-header">
+      <ul class="nav-branding">
+        <li class="nav-branding-logo">
+          <a href="work.html">
+            <img
+              src="assets/branding-images/charis-catotocan-full-name-wordmark.svg"
+              alt="Charis Catotocan logo"
+            />
+          </a>
+        </li>
 
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <div class="marquee-group">
-          <span>BASED IN VANCOUVER</span>
-          <span>𖡼𖤣𖥧𖡼𓋼𖤣𖥧𓋼𓍊</span>
-          <span>AVID LOGO LOVER</span>
-          <span>𖡼.𖤣𖥧𖡼.𖤣𖥧</span>
-          <span>1# RICHMOND DRIVER</span>
-          <span>𖡼𖤣𖥧𖡼𓋼𖤣𖥧𓋼𓍊</span>
-          <span>AWARD WINNING DESIGNER</span>
-          <span>𖡼.𖤣𖥧𖡼.𖤣𖥧</span>
+        <li class="nav-branding-item">
+          <ul class="nav-branding-group">
+            <li class="nav-branding-item rotate">
+              <a href="work.html">
+                <img
+                  src="assets/branding-images/work-page-button.svg"
+                  alt="Logo page work"
+                />
+              </a>
+            </li>
+            <li class="nav-branding-item rotate">
+              <a href="play.html">
+                <img
+                  src="assets/branding-images/logo-page-button.svg"
+                  alt="Logo page work"
+                />
+              </a>
+            </li>
+            <li class="nav-branding-item rotate">
+              <a href="about.html">
+                <img
+                  src="assets/branding-images/about-page-button.svg"
+                  alt="Logo page work"
+                />
+              </a>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </header>
+
+    <main class="hero">
+      <section class="hero-headline-wrapper fade-in">
+        <div class="hero-intro">
+          <h3 class="highlight-pink">a purpose-driven designer</h3>
+          <h3 class="highlight-yellow">specializing in art direction</h3>
+          <h3 class="highlight-green">& logo design</h3>
         </div>
-      </div>
-    </div>
+        <div class="marquee" aria-hidden="true">
+          <div class="marquee-track">
+            <div class="marquee-group">
+              <span>based in vancouver</span>
+              <span>avid logo lover</span>
+              <span>1# richmond driver</span>
+              <span>award winning designer</span>
+              <span>professional scribbler</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
 
     <main class="main-work-section">
       <section class="portfolio" aria-label="Selected work">
@@ -116,10 +111,11 @@
             </a>
             <a href="project-1.html">
               <div class="project-details-overlay">
-                <h3 class="work-grid-project-title" aria-level="2">TAYO</h3>
-                <h4 class="work-grid-project-category" aria-level="3">
-                  Branding ✿ Environmental Design
-                </h4>
+                <ul class="tags">
+                  <h4 class="project-category">
+                    Brand identity &amp; environmental design
+                  </h4>
+                </ul>
               </div>
             </a>
           </li>
@@ -144,12 +140,11 @@
             </a>
             <a href="project-2.html">
               <div class="project-details-overlay">
-                <h3 class="work-grid-project-title" aria-level="2">
-                  MEMORY LANE
-                </h3>
-                <h4 class="work-grid-project-category" aria-level="3">
-                  Social Enterprise ✿ Print Design ✿ Award Winning
-                </h4>
+                <ul class="tags">
+                  <h4 class="project-category">
+                    Award winning Social enterprise
+                  </h4>
+                </ul>
               </div>
             </a>
           </li>
@@ -174,18 +169,45 @@
             </a>
             <a href="project-3.html">
               <div class="project-details-overlay">
-                <h3 class="work-grid-project-title" aria-level="2">TOCHI</h3>
-                <h4 class="work-grid-project-category" aria-level="3">
-                  Brand Refresh ✿ Social Media Campaign
-                </h4>
+                <ul class="tags">
+                  <h4 class="project-category">
+                    shipped social media campaign
+                  </h4>
+                </ul>
               </div>
             </a>
           </li>
 
-          <!-- TODO: swap "#" for real project pages when they exist -->
           <li class="work-page-grid-item project-container fade-in">
             <a
               href="project-4.html"
+              class="margin-bottom"
+              tabindex="-1"
+              aria-hidden="true"
+            >
+              <figure>
+                <img
+                  src="assets/branding-images/project-images/routes-project/charis-catotocan-routes-project-thumbnail.png"
+                  width="1920"
+                  height="1080"
+                  loading="lazy"
+                  class="rounded-image"
+                  alt=""
+                />
+              </figure>
+            </a>
+            <a href="project-4.html">
+              <div class="project-details-overlay">
+                <ul class="tags">
+                  <h4 class="project-category">packaging design</h4>
+                </ul>
+              </div>
+            </a>
+          </li>
+
+          <li class="work-page-grid-item project-container fade-in">
+            <a
+              href="project-5.html"
               class="margin-bottom"
               tabindex="-1"
               aria-hidden="true"
@@ -201,37 +223,13 @@
                 />
               </figure>
             </a>
-            <a href="project-4.html">
+            <a href="project-5.html">
               <div class="project-details-overlay">
-                <h3 class="work-grid-project-title" aria-level="2">
-                  THROUGH&amp;THROUGH
-                </h3>
-                <h4 class="work-grid-project-category" aria-level="3">
-                  Social Cause ✿ Fundraising Campaign
-                </h4>
-              </div>
-            </a>
-          </li>
-
-          <li class="work-page-grid-item project-container fade-in">
-            <a href="#" class="margin-bottom" tabindex="-1" aria-hidden="true">
-              <figure>
-                <img
-                  src="assets/branding-images/project-images/routes-project/charis-catotocan-routes-project-thumbnail.png"
-                  width="1920"
-                  height="1080"
-                  loading="lazy"
-                  class="rounded-image"
-                  alt=""
-                />
-              </figure>
-            </a>
-            <a href="#">
-              <div class="project-details-overlay">
-                <h3 class="work-grid-project-title" aria-level="2">ROUTES</h3>
-                <h4 class="work-grid-project-category" aria-level="3">
-                  Packaging Design
-                </h4>
+                <ul class="tags">
+                  <h4 class="project-category">
+                    award winning fundraising campaign
+                  </h4>
+                </ul>
               </div>
             </a>
           </li>
@@ -251,10 +249,9 @@
             </a>
             <a href="#">
               <div class="project-details-overlay">
-                <h3 class="work-grid-project-title" aria-level="2">CAPSTONE</h3>
-                <h4 class="work-grid-project-category" aria-level="3">
-                  In Progress
-                </h4>
+                <ul class="tags">
+                  <h4 class="project-category">coming soon</h4>
+                </ul>
               </div>
             </a>
           </li>
@@ -264,26 +261,30 @@
 
     <ul class="footer-global">
       <li class="footer-tagline fade-in">
-        <!-- Plain text on purpose: the script below splits it into animated letters -->
-        <div class="tagline-pop" role="img" aria-label="Because I give a chip.">
-          BECAUSE I GIVE A CHIP :3
-        </div>
+        <img
+          src="assets/branding-images/charis-catotocan-full-name-wordmark.svg"
+          alt="Charis Catotocan logo"
+        />
       </li>
 
-      <li class="footer-highlights">
+      <li class="footer-highlights fade-in">
         <p class="footer-description">
           With every project I scrounge up and every tale I weave, there’s one
           thing at the heart of it all: creating for the everyday person and the
           communities they call home.
         </p>
+        <p class="footer-fineprint">
+          &copy; <span id="copyright-years">2026</span>. Crafted with &hearts;
+          by Charis Catotocan
+        </p>
       </li>
 
-      <li class="footer-contact-social">
-        <h4 class="work-grid-project-title" aria-level="2">GET IN TOUCH 〜*</h4>
+      <li class="footer-contact-social fade-in">
+        <h4 class="work-grid-project-title">get in touch</h4>
         <ul class="footer-links-list">
           <!-- TODO: replace placeholder email and social URLs -->
           <li class="footer-item">
-            <a href="mailto:you@example.com">Email</a>
+            <a href="charis.catotocanileto@gmail.com">Email</a>
           </li>
           <li class="footer-item"><a href="#">LinkedIn</a></li>
           <li class="footer-item"><a href="#">Instagram</a></li>
@@ -291,137 +292,82 @@
         </ul>
       </li>
 
-      <li class="footer-pages">
-        <h4 class="work-grid-project-title" aria-level="2">MORE OF ME ⋆˚✿˖°</h4>
+      <li class="footer-pages fade-in">
+        <h4 class="work-grid-project-title">more of me</h4>
         <ul class="footer-links-list">
           <li class="footer-item"><a href="work.html">Home</a></li>
-          <li class="footer-item"><a href="play.html">Progress</a></li>
+          <li class="footer-item"><a href="play.html">logos</a></li>
           <li class="footer-item"><a href="about.html">About</a></li>
         </ul>
       </li>
 
-      <li class="footer-full-width">
-        <p><a href="#top">⋆⟡↑ Back Up Bucko ↑⟡⋆</a></p>
-        <p class="footer-fineprint">
-          &copy; <span id="copyright-years">2026</span>. Crafted with ꨄ︎ by
-          Charis Catotocan.
-        </p>
-      </li>
-    </ul>
+      <script>
+        /* Copyright: 2026 to five years from now */
+        (function () {
+          const startYear = 2026;
+          const endYear = new Date().getFullYear() + 5;
+          const el = document.getElementById("copyright-years");
+          if (el) {
+            el.textContent =
+              endYear > startYear
+                ? startYear + "–" + endYear
+                : String(startYear);
+          }
+        })();
+      </script>
 
-    <script>
-      /* Copyright: show a single year, or a range once the year passes 2026 */
-      (function () {
-        const startYear = 2026;
-        const currentYear = new Date().getFullYear();
-        const el = document.getElementById("copyright-years");
-        if (el) {
-          el.textContent =
-            currentYear > startYear
-              ? startYear + "-" + currentYear
-              : String(startYear);
-        }
-      })();
-    </script>
+      <script>
+        /* Fade-in on scroll (single observer) */
+        (function () {
+          const items = document.querySelectorAll(".fade-in");
+          if (!("IntersectionObserver" in window)) {
+            items.forEach((el) => el.classList.add("is-visible"));
+            return;
+          }
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("is-visible");
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.15 },
+          );
+          items.forEach((el) => observer.observe(el));
+        })();
+      </script>
 
-    <script>
-      /* Fade-in on scroll (single observer) */
-      (function () {
-        const items = document.querySelectorAll(".fade-in");
-        if (!("IntersectionObserver" in window)) {
-          items.forEach((el) => el.classList.add("is-visible"));
-          return;
-        }
-        const observer = new IntersectionObserver(
-          (entries) => {
-            entries.forEach((entry) => {
-              if (entry.isIntersecting) {
-                entry.target.classList.add("is-visible");
-                observer.unobserve(entry.target);
-              }
-            });
-          },
-          { threshold: 0.15 },
-        );
-        items.forEach((el) => observer.observe(el));
-      })();
-    </script>
+      <script>
+        /* Marquee: clone the group to fill the viewport, rebuild on resize */
+        (function () {
+          const track = document.querySelector(".marquee-track");
+          if (!track || !track.firstElementChild) return;
+          const group = track.firstElementChild;
 
-    <script>
-      /* Footer tagline: split into letters that pop in */
-      document.querySelectorAll(".tagline-pop").forEach((el) => {
-        const words = el.textContent.trim().split(/\s+/);
-        el.textContent = "";
-        let i = 0;
+          function build() {
+            while (track.children.length > 1) {
+              track.removeChild(track.lastElementChild);
+            }
+            const width = group.offsetWidth;
+            if (!width) return;
+            const copies = Math.ceil(window.innerWidth / width) + 1;
+            for (let i = 0; i < copies; i++) {
+              track.appendChild(group.cloneNode(true));
+            }
+            track.style.setProperty("--shift", width + "px");
+          }
 
-        words.forEach((word, w) => {
-          const wordSpan = document.createElement("span");
-          wordSpan.className = "word";
-          wordSpan.setAttribute("aria-hidden", "true");
+          window.addEventListener("load", build);
 
-          [...word].forEach((letter) => {
-            const ch = document.createElement("span");
-            ch.className = "ch";
-            ch.textContent = letter;
-            ch.style.setProperty("--i", i++);
-            wordSpan.appendChild(ch);
+          let resizeTimer;
+          window.addEventListener("resize", () => {
+            clearTimeout(resizeTimer);
+            resizeTimer = setTimeout(build, 150);
           });
-
-          el.appendChild(wordSpan);
-          if (w < words.length - 1) {
-            el.appendChild(document.createTextNode(" "));
-            i++; /* counts the space so the timing stays even */
-          }
-        });
-      });
-
-      /* Hero headline: split into words and pop them in on load */
-      document.querySelectorAll(".hero-pop").forEach((el) => {
-        const words = el.textContent.trim().split(/\s+/);
-        el.textContent = "";
-
-        words.forEach((word, i) => {
-          const w = document.createElement("span");
-          w.className = "w";
-          w.textContent = word;
-          w.style.setProperty("--i", i);
-          el.appendChild(w);
-          if (i < words.length - 1)
-            el.appendChild(document.createTextNode(" "));
-        });
-
-        document.fonts.ready.then(() => el.classList.add("is-playing"));
-      });
-    </script>
-
-    <script>
-      /* Marquee: clone the group to fill the viewport, rebuild on resize */
-      (function () {
-        const track = document.querySelector(".marquee-track");
-        if (!track || !track.firstElementChild) return;
-        const group = track.firstElementChild;
-
-        function build() {
-          while (track.children.length > 1) {
-            track.removeChild(track.lastElementChild);
-          }
-          const width = group.offsetWidth;
-          if (!width) return;
-          const copies = Math.ceil(window.innerWidth / width) + 1;
-          for (let i = 0; i < copies; i++) {
-            track.appendChild(group.cloneNode(true));
-          }
-          track.style.setProperty("--shift", width + "px");
-        }
-
-        window.addEventListener("load", build);
-
-        let resizeTimer;
-        window.addEventListener("resize", () => {
-          clearTimeout(resizeTimer);
-          resizeTimer = setTimeout(build, 150);
-        });
-      })();
-    </script>
+        })();
+      </script>
+    </ul>
   </body>
 </html>

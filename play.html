@@ -11,9 +11,8 @@
     <link
       rel="icon"
       type="image/svg+xml"
-      href="assets/branding-images/charis-catotocan-logo-favicon-c.svg"
+      href="assets/branding-images/charis-catotocan-favicon.svg"
     />
-    <!-- TODO: replace with your real domain. Open Graph images need an absolute URL. -->
     <meta
       property="og:image"
       content="https://your-domain.com/screenshot.jpg"
@@ -22,48 +21,74 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css"
     />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
-      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
     <link rel="stylesheet" href="./styles/style.css" />
     <link rel="stylesheet" href="./styles/masonry.css" />
-    <link rel="stylesheet" href="./lightbox2/dist/css/lightbox.min.css" />
   </head>
 
   <body class="work-page" id="top">
-    <section class="hero">
-      <header class="hero-header">
-        <ul class="nav-branding">
-          <li class="nav-branding-logo">
-            <a href="work.html">
-              <img
-                src="assets/branding-images/charis-catotocan-logo-colour.svg"
-                alt="Charis Catotocan logo"
-              />
-            </a>
-          </li>
-          <li class="nav-branding-item">
-            <ul class="nav-branding-group">
-              <li class="nav-branding-item">
-                <a href="work.html" class="nav-link-primary" aria-current="page"
-                  >WORK</a
-                >
-              </li>
-              <li class="nav-branding-item">
-                <a href="play.html" class="nav-link-primary">PROGRESS</a>
-              </li>
-              <li class="nav-branding-item">
-                <a href="about.html" class="nav-link-primary">ABOUT</a>
-              </li>
-            </ul>
-          </li>
-        </ul>
-      </header>
-    </section>
+    <header class="hero-header">
+      <ul class="nav-branding">
+        <li class="nav-branding-logo">
+          <a href="work.html">
+            <img
+              src="assets/branding-images/charis-catotocan-full-name-wordmark-green.svg"
+              alt="Charis Catotocan logo"
+            />
+          </a>
+        </li>
+
+        <li class="nav-branding-item">
+          <ul class="nav-branding-group">
+            <li class="nav-branding-item rotate">
+              <a href="work.html">
+                <img
+                  src="assets/branding-images/work-page-button.svg"
+                  alt="Logo page work"
+                />
+              </a>
+            </li>
+            <li class="nav-branding-item rotate">
+              <a href="play.html">
+                <img
+                  src="assets/branding-images/logo-page-button.svg"
+                  alt="Logo page work"
+                />
+              </a>
+            </li>
+            <li class="nav-branding-item rotate">
+              <a href="about.html">
+                <img
+                  src="assets/branding-images/about-page-button.svg"
+                  alt="Logo page work"
+                />
+              </a>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </header>
+
+    <main class="hero">
+      <section class="logo-hero-page-headline-wrapper fade-in">
+        <div class="hero-intro">
+          <h2 class="highlight-pink">the best logos</h2>
+          <h2 class="highlight-yellow">begin with chicken scratch</h2>
+          <h2 class="highlight-green">and a whole lot of iteration</h2>
+        </div>
+        <div class="marquee" aria-hidden="true">
+          <div class="marquee-text">my personal favourite logos ↓↓↓</div>
+          <div class="marquee-track">
+            <div class="marquee-group">
+              <span>gulf & fraser</span>
+              <span>hershey's kisses</span>
+              <span>cowdog</span>
+              <span>san diego wildlife alliance</span>
+              <span>suica</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
 
     <main class="main-work">
       <section class="portfolio">
@@ -71,18 +96,18 @@
           <li class="masonry-item">
             <a
               href="css-masonry/files/images/charis-catotocan-chafe-logo-process.gif"
-              data-lightbox="project-1"
-              data-title="Chafe Logo Sketches"
+              data-title="chafé"
+              data-category="process sketches"
             >
-              <figure class="project-image border">
+              <figure class="project-image border fade-in">
                 <img
                   src="css-masonry/files/images/charis-catotocan-chafe-logo-process.gif"
                   width="800"
                   height="1200"
                   loading="lazy"
-                  class="rotate"
-                  alt="Cherry plant"
-                  title="Cherry plant"
+                  class="rounded-image"
+                  alt="Chafe logo sketches"
+                  title="Chafe logo sketches"
                 />
               </figure>
             </a>
@@ -90,16 +115,16 @@
           <li class="masonry-item">
             <a
               href="css-masonry/files/images/charis-catotocan-heyu-logo.jpg"
-              data-lightbox="project-2"
-              data-title="Oranges and Pomegranates"
+              data-title="heyu"
+              data-category="finalized logo"
             >
-              <figure class="project-image border">
+              <figure class="project-image border fade-in">
                 <img
                   src="css-masonry/files/images/charis-catotocan-heyu-logo.jpg"
                   width="1152"
                   height="768"
                   loading="lazy"
-                  class="rotate"
+                  class="rounded-image"
                   alt="Oranges and Pomegranates"
                   title="Oranges and Pomegranates"
                 />
@@ -109,16 +134,16 @@
           <li class="masonry-item">
             <a
               href="css-masonry/files/images/charis-catotocan-tayo-logo-process.gif"
-              data-lightbox="project-3"
-              data-title="Strawberry"
+              data-title="tayo"
+              data-category="process sketches"
             >
-              <figure class="project-image border">
+              <figure class="project-image border fade-in">
                 <img
                   src="css-masonry/files/images/charis-catotocan-tayo-logo-process.gif"
                   width="1072"
                   height="657"
                   loading="lazy"
-                  class="rotate"
+                  class="rounded-image"
                   alt="Strawberry"
                   title="Strawberry"
                 />
@@ -128,16 +153,16 @@
           <li class="masonry-item">
             <a
               href="css-masonry/files/images/charis-catotocan-chafe-logo.jpg"
-              data-lightbox="project-4"
-              data-title="Blueberries"
+              data-title="chafé"
+              data-category="finalized logo"
             >
-              <figure class="project-image border">
+              <figure class="project-image border fade-in">
                 <img
                   src="css-masonry/files/images/charis-catotocan-chafe-logo.jpg"
                   width="986"
                   height="657"
                   loading="lazy"
-                  class="rotate"
+                  class="rounded-image"
                   alt="Blueberries"
                   title="Blueberries"
                 />
@@ -147,16 +172,16 @@
           <li class="masonry-item">
             <a
               href="css-masonry/files/images/charis-catotocan-hyou-logo-process.gif"
-              data-lightbox="project-5"
-              data-title="Pears"
+              data-title="heyu"
+              data-category="process sketches"
             >
-              <figure class="project-image border">
+              <figure class="project-image border fade-in">
                 <img
                   src="css-masonry/files/images/charis-catotocan-hyou-logo-process.gif"
                   width="1028"
                   height="657"
                   loading="lazy"
-                  class="rotate"
+                  class="rounded-image"
                   alt="Pears"
                   title="Pears"
                 />
@@ -166,16 +191,16 @@
           <li class="masonry-item">
             <a
               href="css-masonry/files/images/charis-catotocan-tayo-logo.jpg"
-              data-lightbox="project-6"
-              data-title="Easter eggs"
+              data-title="tayo"
+              data-category="finalized logo"
             >
-              <figure class="project-image border">
+              <figure class="project-image border fade-in">
                 <img
                   src="css-masonry/files/images/charis-catotocan-tayo-logo.jpg"
                   width="523"
                   height="657"
                   loading="lazy"
-                  class="rotate"
+                  class="rounded-image"
                   alt="Easter eggs"
                   title="Easter eggs"
                 />
@@ -185,16 +210,16 @@
           <li class="masonry-item">
             <a
               href="css-masonry/files/images/charis-catotocan-personal-brand-logo.gif"
-              data-lightbox="project-7"
-              data-title="Lemons"
+              data-title="personal logo"
+              data-category="process sketches"
             >
-              <figure class="project-image border">
+              <figure class="project-image border fade-in">
                 <img
                   src="css-masonry/files/images/charis-catotocan-personal-brand-logo.gif"
                   width="493"
                   height="657"
                   loading="lazy"
-                  class="rotate"
+                  class="rounded-image"
                   alt="Lemons"
                   title="Lemons"
                 />
@@ -204,16 +229,16 @@
           <li class="masonry-item">
             <a
               href="css-masonry/files/images/charis-catotocan-personal-logo.jpg"
-              data-lightbox="project-8"
-              data-title="Cherries"
+              data-title="personal logo"
+              data-category="finalized design"
             >
-              <figure class="project-image border">
+              <figure class="project-image border fade-in">
                 <img
                   src="css-masonry/files/images/charis-catotocan-personal-logo.jpg"
                   width="985"
                   height="657"
                   loading="lazy"
-                  class="rotate"
+                  class="rounded-image"
                   alt="Cherries"
                   title="Cherries"
                 />
@@ -222,17 +247,17 @@
           </li>
           <li class="masonry-item">
             <a
-              href="css-masonry/files/images/grapes.jpg"
-              data-lightbox="project-9"
-              data-title="Grapes"
+              href="css-masonry/files/images/charis-catotocan-personal-brand-logo.gif"
+              data-title="personal logo"
+              data-category="Logo design"
             >
-              <figure class="project-image border">
+              <figure class="project-image border fade-in">
                 <img
-                  src="css-masonry/files/images/grapes.jpg"
+                  src="css-masonry/files/images/charis-catotocan-personal-brand-logo.gif"
                   width="985"
                   height="657"
                   loading="lazy"
-                  class="rotate"
+                  class="rounded-image"
                   alt="Grapes"
                   title="Grapes"
                 />
@@ -241,77 +266,240 @@
           </li>
         </ul>
       </section>
-      <section class="full-width-section">
-        <div class="full-width-headline-wrapper">
-          <h1 class="h1-full-width">🍨 Finally, dessert:</h1>
-          <h2 class="h2-full-width">The Playground page</h2>
-          <p class="max-text-width">
-            A Playground page is often a scattered grid of half-finished
-            projects, random ideas, personal experiments, and rejected work we
-            don’t usually get to see in a polished portfolio. It’s the space
-            where the rules don’t apply—you don’t need to fit a brief, explain
-            your process, or curate what stays and what goes.
+
+      <ul class="footer-global">
+        <li class="footer-tagline fade-in">
+          <img
+            src="assets/branding-images/charis-catotocan-full-name-wordmark.svg"
+            alt="Charis Catotocan logo"
+          />
+        </li>
+
+        <li class="footer-highlights fade-in">
+          <p class="footer-description">
+            With every project I scrounge up and every tale I weave, there’s one
+            thing at the heart of it all: creating for the everyday person and
+            the communities they call home.
           </p>
-          <p class="max-text-width">This is the low-pressure zone.</p>
-          <p class="max-text-width">
-            If you’re feeling unsure about sharing your work, start with a Play
-            page.
+          <p class="footer-fineprint">
+            &copy; <span id="copyright-years">2026</span>. Crafted with &hearts;
+            by Charis Catotocan
           </p>
-          <p class="max-text-width">
-            It’s a space for dreams and ideas still finding their footing.
-          </p>
-        </div>
-      </section>
+        </li>
+
+        <li class="footer-contact-social fade-in">
+          <h4 class="work-grid-project-title">get in touch</h4>
+          <ul class="footer-links-list">
+            <!-- TODO: replace placeholder email and social URLs -->
+            <li class="footer-item">
+              <a href="charis.catotocanileto@gmail.com">Email</a>
+            </li>
+            <li class="footer-item"><a href="#">LinkedIn</a></li>
+            <li class="footer-item"><a href="#">Instagram</a></li>
+            <li class="footer-item"><a href="#">Behance</a></li>
+          </ul>
+        </li>
+
+        <li class="footer-pages fade-in">
+          <h4 class="work-grid-project-title">more of me</h4>
+          <ul class="footer-links-list">
+            <li class="footer-item"><a href="work.html">Home</a></li>
+            <li class="footer-item"><a href="play.html">Progress</a></li>
+            <li class="footer-item"><a href="about.html">About</a></li>
+          </ul>
+        </li>
+
+        <script>
+          /* Copyright: 2026 to five years from now */
+          (function () {
+            const startYear = 2026;
+            const endYear = new Date().getFullYear() + 5;
+            const el = document.getElementById("copyright-years");
+            if (el) {
+              el.textContent =
+                endYear > startYear
+                  ? startYear + "–" + endYear
+                  : String(startYear);
+            }
+          })();
+        </script>
+
+        <script>
+          /* Fade-in on scroll (single observer) */
+          (function () {
+            const items = document.querySelectorAll(".fade-in");
+            if (!("IntersectionObserver" in window)) {
+              items.forEach((el) => el.classList.add("is-visible"));
+              return;
+            }
+            const observer = new IntersectionObserver(
+              (entries) => {
+                entries.forEach((entry) => {
+                  if (entry.isIntersecting) {
+                    entry.target.classList.add("is-visible");
+                    observer.unobserve(entry.target);
+                  }
+                });
+              },
+              { threshold: 0.15 },
+            );
+            items.forEach((el) => observer.observe(el));
+          })();
+        </script>
+
+        <script>
+          /* Marquee: clone the group to fill the viewport, rebuild on resize */
+          (function () {
+            const track = document.querySelector(".marquee-track");
+            if (!track || !track.firstElementChild) return;
+            const group = track.firstElementChild;
+
+            function build() {
+              while (track.children.length > 1) {
+                track.removeChild(track.lastElementChild);
+              }
+              const width = group.offsetWidth;
+              if (!width) return;
+              const copies = Math.ceil(window.innerWidth / width) + 1;
+              for (let i = 0; i < copies; i++) {
+                track.appendChild(group.cloneNode(true));
+              }
+              track.style.setProperty("--shift", width + "px");
+            }
+
+            window.addEventListener("load", build);
+
+            let resizeTimer;
+            window.addEventListener("resize", () => {
+              clearTimeout(resizeTimer);
+              resizeTimer = setTimeout(build, 150);
+            });
+          })();
+        </script>
+      </ul>
     </main>
 
-    <ul class="footer-global">
-      <li class="footer-tagline">
-        <h2>Let's Connect!</h2>
-        <p>
-          Feel free to reach out with any questions, collaborations, or just to
-          chat about design.
-        </p>
-      </li>
-      <li class="footer-highlights">
-        <h2>Awards & Recognition</h2>
-        <ul class="footer-awards-list">
-          <li class="footer-item">
-            <a href="#">Dean’s List – Year or Term</a>
-          </li>
-          <li class="footer-item">
-            <a href="#">Your Award – Name of Student Award and Year</a>
-          </li>
-          <li class="footer-item">
-            <a href="#">Honourable Mention – Project or Competition Name</a>
-          </li>
-          <li class="footer-item">
-            <a href="#">Other Recognition or Accolade</a>
-          </li>
-        </ul>
-      </li>
+    <dialog class="image-modal" id="lightbox" aria-labelledby="lightbox-title">
+      <div class="lightbox-card">
+        <img class="lightbox-image" alt="" />
+        <div class="lightbox-info">
+          <div class="lightbox-text">
+            <h2 class="lightbox-title" id="lightbox-title"></h2>
+            <p class="lightbox-description"></p>
+          </div>
+          <div class="lightbox-footer">
+            <span class="lightbox-tag"></span>
+            <div class="lightbox-controls">
+              <button
+                class="lightbox-btn lightbox-prev"
+                type="button"
+                aria-label="Previous image"
+              ></button>
+              <button
+                class="lightbox-btn lightbox-next"
+                type="button"
+                aria-label="Next image"
+              ></button>
+              <button
+                class="lightbox-btn lightbox-close"
+                type="button"
+                aria-label="Close"
+              ></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </dialog>
 
-      <li class="footer-contact-social">
-        <h2>Contact & Social</h2>
-        <ul class="footer-socials-list">
-          <li class="footer-item"><a href="#">Insta</a></li>
-          <li class="footer-item"><a href="#">LinkedIn</a></li>
-          <li class="footer-item"><a href="#">Behance</a></li>
-        </ul>
-      </li>
+    <script>
+      /* Lightbox: open, close (with pop-out), previous and next */
+      (function () {
+        const dialog = document.getElementById("lightbox");
+        if (!dialog) return;
 
-      <li class="footer-full-width">
-        <p><a href="#top">Smooth scroll to the top</a></p>
-        <p class="footer-fineprint">
-          &copy; <span id="copyright-years">2020-</span>. Hand crafted with
-          <span class="heart">❤</span>
-          by James Neufeld.
-        </p>
-        <script>
-          document.getElementById("copyright-years").textContent +=
-            new Date().getFullYear();
-        </script>
-      </li>
-    </ul>
-    <script src="./lightbox2/dist/js/lightbox-plus-jquery.min.js"></script>
+        const img = dialog.querySelector(".lightbox-image");
+        const title = dialog.querySelector(".lightbox-title");
+        const description = dialog.querySelector(".lightbox-description");
+        const tag = dialog.querySelector(".lightbox-tag");
+        const links = [...document.querySelectorAll(".masonry-item a")];
+        const reduceMotion = window.matchMedia(
+          "(prefers-reduced-motion: reduce)",
+        );
+        let current = 0;
+
+        function show(index) {
+          current = (index + links.length) % links.length;
+          const link = links[current];
+          const thumb = link.querySelector("img");
+
+          img.src = link.href;
+          img.alt = thumb ? thumb.alt : "";
+          title.textContent = link.dataset.title || "";
+
+          description.textContent = link.dataset.description || "";
+          description.hidden = !link.dataset.description;
+
+          tag.textContent = link.dataset.category || "";
+          tag.hidden = !link.dataset.category;
+
+          dialog.scrollTop = 0;
+        }
+
+        /* Play the pop-out animation, then actually close */
+        function closeModal() {
+          if (!dialog.open || dialog.classList.contains("is-closing")) return;
+
+          if (reduceMotion.matches) {
+            dialog.close();
+            return;
+          }
+
+          dialog.classList.add("is-closing");
+          dialog.addEventListener("animationend", function done(e) {
+            if (e.animationName !== "modal-pop-out") return;
+            dialog.removeEventListener("animationend", done);
+            dialog.classList.remove("is-closing");
+            dialog.close();
+          });
+        }
+
+        links.forEach((link, i) => {
+          link.addEventListener("click", (e) => {
+            e.preventDefault();
+            show(i);
+            if (!dialog.open) dialog.showModal();
+          });
+        });
+
+        dialog
+          .querySelector(".lightbox-prev")
+          .addEventListener("click", () => show(current - 1));
+        dialog
+          .querySelector(".lightbox-next")
+          .addEventListener("click", () => show(current + 1));
+        dialog
+          .querySelector(".lightbox-close")
+          .addEventListener("click", closeModal);
+
+        /* Escape: stop the instant close and use ours instead */
+        dialog.addEventListener("cancel", (e) => {
+          e.preventDefault();
+          closeModal();
+        });
+
+        /* Arrow keys */
+        dialog.addEventListener("keydown", (e) => {
+          if (e.key === "ArrowLeft") show(current - 1);
+          if (e.key === "ArrowRight") show(current + 1);
+        });
+
+        /* Click on the dimmed backdrop */
+        dialog.addEventListener("click", (e) => {
+          if (e.target === dialog) closeModal();
+        });
+
+        dialog.addEventListener("close", () => img.removeAttribute("src"));
+      })();
+    </script>
   </body>
 </html>
