@@ -3039,23 +3039,16 @@ html:has(.lightbox[open]) {
 
 /* ---------- Small phones (575px and down) ---------- */
 @media (max-width: 575px) {
-  /* Two columns so "get in touch" never wraps */
   .footer-global {
-    grid-template-columns: 1f 1fr;
-    row-gap: 2rem;
-    padding-block: var(--padding-large);
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-pages {
+    grid-column: 1;
   }
 
   .footer-contact-social {
     grid-column: 2;
-    grid-column: 3 / 4;
-    text-align: center;
-  }
-
-  .footer-pages {
-    grid-column: 2;
-    grid-column: 1 / 2;
-    text-align: center;
   }
 
   .footer-fineprint {
